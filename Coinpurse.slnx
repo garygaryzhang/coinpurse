@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/api/" />
+  <Folder Name="/api/src/">
+    <Project Path="api/src/Coinpurse.Api/Coinpurse.Api.csproj" />
+  </Folder>
+  <Folder Name="/api/tests/">
+    <Project Path="api/tests/Coinpurse.Api.Tests/Coinpurse.Api.Tests.csproj" />
+  </Folder>
+</Solution>
